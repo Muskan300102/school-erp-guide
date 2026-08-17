@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>School ERP — Complete Guide</title>
+  <meta name="description" content="What is School ERP? Features, components, and comparison with Indian and global ERP products — explained briefly." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="guide.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">School ERP Guide</a>
+    <nav aria-label="Page sections">
+      <a href="#what">What is it</a>
+      <a href="#components">Components</a>
+      <a href="#features">Features</a>
+      <a href="#compare">Compare ERPs</a>
+      <a href="#build">Build phases</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- 1. What is School ERP -->
+    <section id="what" class="hero">
+      <p class="eyebrow">Reference document · August 2026</p>
+      <h1>What is a School ERP?</h1>
+      <p class="lede">
+        <strong>School ERP</strong> (Enterprise Resource Planning for schools) is cloud or on-premise software that connects
+        <em>all daily school operations</em> — students, staff, fees, exams, attendance, transport, and parent communication —
+        into one shared system instead of Excel sheets, paper registers, and separate apps.
+      </p>
+      <div class="hero-grid">
+        <article class="card">
+          <h3>Also called</h3>
+          <p>School Management System (SMS), Student Information System (SIS), Campus Management Software, School ERP Software.</p>
+        </article>
+        <article class="card">
+          <h3>Who uses it</h3>
+          <p>Principals, admins, teachers, accountants, parents, and sometimes students — each sees a role-based view.</p>
+        </article>
+        <article class="card">
+          <h3>Why schools buy it</h3>
+          <p>Save staff time, reduce fee leakage, give parents real-time updates, and produce board-ready report cards & compliance reports.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Stakeholders -->
+    <section class="section">
+      <h2>Stakeholders & portals</h2>
+      <p class="section-lede">Every School ERP is really several connected portals sharing one database.</p>
+      <div class="stakeholder-row">
+        <div class="chip-card"><span class="role">Admin / Principal</span><p>Dashboards, reports, approvals, fee overview, staff management.</p></div>
+        <div class="chip-card"><span class="role">Teacher</span><p>Attendance, marks entry, homework, timetable, leave.</p></div>
+        <div class="chip-card"><span class="role">Parent</span><p>Child attendance, fees, results, notices — via app, web, or WhatsApp.</p></div>
+        <div class="chip-card"><span class="role">Student</span><p>Homework, timetable, results (more common in higher grades).</p></div>
+        <div class="chip-card"><span class="role">Accountant</span><p>Fee ledger, receipts, defaulters, payment reconciliation.</p></div>
+        <div class="chip-card"><span class="role">Transport / Hostel</span><p>Routes, boarding alerts, room allocation (where applicable).</p></div>
+      </div>
+    </section>
+
+    <!-- Components -->
+    <section id="components" class="section band">
+      <h2>Core components explained</h2>
+      <p class="section-lede">16 modules that make up a full School ERP. Click any card to expand details.</p>
+      <div class="filter-bar">
+        <input type="search" id="componentSearch" placeholder="Search components…" aria-label="Search components" />
+        <div class="legend">
+          <span class="tag standard">Standard</span>
+          <span class="tag diff">Differentiator</span>
+          <span class="tag emerging">Emerging</span>
+        </div>
+      </div>
+      <div class="accordion" id="componentsAccordion"></div>
+    </section>
+
+    <!-- Feature list by tier -->
+    <section id="features" class="section">
+      <h2>Complete feature list</h2>
+      <p class="section-lede">Features grouped by how common they are in the market today.</p>
+      <div class="tabs" role="tablist" aria-label="Feature tiers">
+        <button type="button" class="tab active" role="tab" aria-selected="true" data-tab="standard">Standard (must-have)</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="differentiator">Differentiator (win themes)</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="emerging">Emerging (AI & policy)</button>
+      </div>
+      <div class="tab-panels">
+        <div class="tab-panel active" id="panel-standard" role="tabpanel"></div>
+        <div class="tab-panel" id="panel-differentiator" role="tabpanel" hidden></div>
+        <div class="tab-panel" id="panel-emerging" role="tabpanel" hidden></div>
+      </div>
+    </section>
+
+    <!-- Comparison -->
+    <section id="compare" class="section band">
+      <h2>Compare with existing ERPs</h2>
+      <p class="section-lede">
+        How leading Indian and global products stack up on key modules.
+        <strong>Y</strong> = yes · <strong>P</strong> = partial/add-on · <strong>?</strong> = unclear · <strong>N</strong> = not typical
+      </p>
+      <div class="compare-controls">
+        <button type="button" class="filter-btn active" data-region="all">All</button>
+        <button type="button" class="filter-btn" data-region="india">India</button>
+        <button type="button" class="filter-btn" data-region="global">Global</button>
+        <input type="search" id="matrixSearch" placeholder="Filter features…" aria-label="Filter comparison matrix" />
+      </div>
+      <div class="matrix-wrap">
+        <table class="matrix" id="comparisonMatrix">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="compare-summary">
+        <h3>Quick takeaways</h3>
+        <div class="summary-grid">
+          <article>
+            <h4>Indian ERPs (Entab, Fedena, Teachmint…)</h4>
+            <p>Strong on fees, UPI, CBSE report cards, parent apps, WhatsApp. Depth varies — enterprise vendors (Entab) go wider; SMB tools (Pathshala, Chatmadi) focus on affordability & messaging.</p>
+          </article>
+          <article>
+            <h4>Global SIS (PowerSchool, Blackbaud…)</h4>
+            <p>Deep academics, district reporting, admissions & fundraising — but weak on India-specific needs: UPI, vernacular UI, CBSE formats, DPDP, APAAR/UDISE+.</p>
+          </article>
+          <article>
+            <h4>Open source (OpenEduCat)</h4>
+            <p>70+ modules, self-host or cloud — flexible but needs technical setup. Good for institutes with IT teams.</p>
+          </article>
+          <article>
+            <h4>WhatsApp-first (Chatmadi, EdPayU)</h4>
+            <p>Parents stay on WhatsApp instead of forced app installs. AI chat analysis is an emerging wedge.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Build phases -->
+    <section id="build" class="section">
+      <h2>Recommended build phases</h2>
+      <p class="section-lede">What to ship first vs later when building your own School ERP.</p>
+      <div class="phase-grid">
+        <article class="phase mvp">
+          <span class="phase-label">Phase 1 · MVP</span>
+          <h3>Ship in 3–6 months</h3>
+          <ul id="phaseMvp"></ul>
+        </article>
+        <article class="phase">
+          <span class="phase-label">Phase 2 · Differentiators</span>
+          <h3>Months 6–12</h3>
+          <ul id="phase2"></ul>
+        </article>
+        <article class="phase">
+          <span class="phase-label">Phase 3 · Emerging</span>
+          <h3>Year 2+</h3>
+          <ul id="phase3"></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Architecture diagram -->
+    <section class="section band">
+      <h2>How components connect</h2>
+      <p class="section-lede">One central student record feeds every module.</p>
+      <div class="architecture">
+        <div class="arch-center">Student & Staff Master Database</div>
+        <div class="arch-ring">
+          <span>Admission</span><span>Attendance</span><span>Fees</span><span>Exams</span>
+          <span>Communication</span><span>Transport</span><span>HR</span><span>Library</span>
+        </div>
+        <div class="arch-outer">
+          <span>Parent App</span><span>Teacher App</span><span>Admin Web</span><span>WhatsApp / SMS</span><span>Payment Gateway</span><span>Reports & Analytics</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>School ERP reference guide · Static HTML/CSS/JS · No build step required</p>
+      <p class="muted">Legend: Standard = table stakes · Differentiator = fewer vendors do it well · Emerging = AI, NEP, new policy</p>
+    </footer>
+  </main>
+
+  <button type="button" class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script src="guide.js"></script>
+</body>
+</html>
